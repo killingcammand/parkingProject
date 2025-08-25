@@ -1,0 +1,213 @@
+[
+  {
+    "id": "A-101",
+    "label": "101",
+    "zone": "A",
+    "level": "Ground",
+    "type": "car",
+    "status": "occupied",
+    "sensor": {
+      "id": "ESP-A101",
+      "online": true,
+      "rssi": -60
+    },
+    "updatedAt": "2025-08-25T02:16:52.668Z"
+  },
+  {
+    "id": "A-102",
+    "label": "102",
+    "zone": "A",
+    "level": "Ground",
+    "type": "car",
+    "status": "maintenance",
+    "sensor": {
+      "id": "ESP-A102",
+      "online": true,
+      "rssi": -58
+    },
+    "updatedAt": "2025-08-25T02:15:10.055Z"
+  },
+  {
+    "id": "A-103",
+    "label": "103",
+    "zone": "A",
+    "level": "Ground",
+    "type": "car",
+    "status": "occupied",
+    "sensor": {
+      "id": "ESP-A103",
+      "online": true,
+      "rssi": -61
+    },
+    "updatedAt": "2025-08-25T02:12:19.110Z"
+  },
+  {
+    "id": "B-201",
+    "label": "201",
+    "zone": "B",
+    "level": "Level1",
+    "type": "car",
+    "status": "reserved",
+    "sensor": {
+      "id": "ESP-B201",
+      "online": true,
+      "rssi": -55
+    },
+    "updatedAt": "2025-08-25T02:13:10.828Z"
+  },
+  {
+    "id": "B-202",
+    "label": "202",
+    "zone": "B",
+    "level": "Level1",
+    "type": "car",
+    "status": "available",
+    "sensor": {
+      "id": "ESP-B202",
+      "online": true,
+      "rssi": -57
+    },
+    "updatedAt": "2025-08-25T02:15:29.539Z"
+  },
+  {
+    "id": "C-301",
+    "label": "301",
+    "zone": "C",
+    "level": "Level2",
+    "type": "electric",
+    "status": "occupied",
+    "sensor": {
+      "id": "ESP-C301",
+      "online": true,
+      "rssi": -59
+    },
+    "updatedAt": "2025-08-25T02:16:26.251Z"
+  },
+  {
+    "id": "C-302",
+    "label": "302",
+    "zone": "C",
+    "level": "Level2",
+    "type": "electric",
+    "status": "reserved",
+    "sensor": {
+      "id": "ESP-C302",
+      "online": true,
+      "rssi": -62
+    },
+    "updatedAt": "2025-08-25T02:16:41.383Z"
+  },
+  {
+    "id": "D-401",
+    "label": "401",
+    "zone": "D",
+    "level": "Level3",
+    "type": "car",
+    "status": "occupied",
+    "sensor": {
+      "id": "ESP-D401",
+      "online": true,
+      "rssi": -60
+    },
+    "updatedAt": "2025-08-25T02:16:18.502Z"
+  },
+  {
+    "id": "D-402",
+    "label": "402",
+    "zone": "D",
+    "level": "Level3",
+    "type": "car",
+    "status": "available",
+    "sensor": {
+      "id": "ESP-D402",
+      "online": true,
+      "rssi": -63
+    },
+    "updatedAt": "2025-08-25T02:17:22.187Z"
+  },
+  {
+    "id": "E-501",
+    "label": "501",
+    "zone": "E",
+    "level": "Basement",
+    "type": "car",
+    "status": "reserved",
+    "sensor": {
+      "id": "ESP-E501",
+      "online": true,
+      "rssi": -67
+    },
+    "updatedAt": "2025-08-25T02:14:51.381Z"
+  },
+  {
+    "id": "E-502",
+    "label": "502",
+    "zone": "E",
+    "level": "Basement",
+    "type": "car",
+    "status": "maintenance",
+    "sensor": {
+      "id": "ESP-E502",
+      "online": true,
+      "rssi": -67
+    },
+    "updatedAt": "2025-08-25T02:17:00.049Z"
+  },
+  {
+    "id": "E-503",
+    "label": "503",
+    "zone": "E",
+    "level": "Basement",
+    "type": "car",
+    "status": "occupied",
+    "sensor": {
+      "id": "ESP-E503",
+      "online": true,
+      "rssi": -67
+    },
+    "updatedAt": "2025-08-25T02:16:33.654Z"
+  },
+  {
+    "id": "E-504",
+    "label": "504",
+    "zone": "E",
+    "level": "Basement",
+    "type": "car",
+    "status": "maintenance",
+    "sensor": {
+      "id": "ESP-E504",
+      "online": true,
+      "rssi": -67
+    },
+    "updatedAt": "2025-08-25T02:17:07.794Z"
+  },
+  {
+    "id": "E-505",
+    "label": "505",
+    "zone": "E",
+    "level": "Basement",
+    "type": "car",
+    "status": "maintenance",
+    "sensor": {
+      "id": "ESP-E505",
+      "online": true,
+      "rssi": -67
+    },
+    "updatedAt": "2025-08-25T02:16:45.270Z"
+  },
+  {
+    "id": "A-111",
+    "label": "111",
+    "zone": "A",
+    "level": "Ground",
+    "type": "car",
+    "status": "occupied",
+    "sensor": {
+      "id": "ESP-A206",
+      "online": true,
+      "rssi": -60
+    },
+    "createdAt": "2025-08-25T01:47:43.835Z",
+    "updatedAt": "2025-08-25T02:16:10.758Z"
+  }
+]

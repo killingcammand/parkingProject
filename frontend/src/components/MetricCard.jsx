@@ -1,0 +1,1 @@
+export default function MetricCard({title,value,sub}){ return (<div className='card p-5'><div className='text-slate-500 text-sm'>{title}</div><div className='text-3xl font-semibold mt-2'>{value}</div>{sub&&<div className='text-xs text-slate-500 mt-1'>{sub}</div>}</div>) }
